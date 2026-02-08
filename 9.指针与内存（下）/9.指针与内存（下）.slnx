@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="9.指针与内存（下）/9.指针与内存（下）.vcxproj" />
+</Solution>
